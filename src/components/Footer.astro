@@ -1,0 +1,14 @@
+---
+// src/components/Footer.astro
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-border py-8 px-6">
+  <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+    <span class="font-mono text-xs text-textmuted">© {year} Harsh Gajjar</span>
+    <span class="font-mono text-xs text-textmuted">
+      Built with <a href="https://astro.build" class="hover:text-coral transition-colors">Astro</a>
+      &amp; <a href="https://tailwindcss.com" class="hover:text-coral transition-colors">Tailwind</a>
+    </span>
+  </div>
+</footer>

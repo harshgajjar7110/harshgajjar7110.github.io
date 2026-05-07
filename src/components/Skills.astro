@@ -1,0 +1,43 @@
+---
+// src/components/Skills.astro
+import SkillGroup from './SkillGroup.astro';
+
+const groups = [
+  {
+    label: 'Core',
+    skills: ['Java', 'Spring Boot', 'Microservices', 'System Design', 'DDD', 'TDD'],
+  },
+  {
+    label: 'Cloud & Infra',
+    skills: ['Docker', 'Kubernetes', 'Azure', 'GCP', 'Apache Kafka', 'CI/CD'],
+  },
+  {
+    label: 'Frontend',
+    skills: ['React', 'Angular', 'TypeScript', 'RxJS'],
+  },
+  {
+    label: 'AI / ML',
+    skills: ['LLMs', 'RAG', 'Apache Spark', 'Prompt Engineering'],
+  },
+  {
+    label: 'Databases',
+    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Elasticsearch'],
+  },
+];
+---
+
+<section id="skills" class="py-24 px-6 bg-surface/30">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold mb-12 fade-in">
+      Technical <span class="gradient-text">Skills</span>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {groups.map((group) => (
+        <div class="fade-in">
+          <SkillGroup label={group.label} skills={group.skills} />
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
