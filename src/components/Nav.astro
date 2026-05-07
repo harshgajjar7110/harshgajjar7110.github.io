@@ -1,0 +1,25 @@
+---
+// src/components/Nav.astro
+---
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-bg/80 backdrop-blur-md border-b border-border">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <!-- Monogram -->
+    <a href="/" class="font-bold text-xl gradient-text font-mono">HG</a>
+
+    <!-- Links -->
+    <div class="flex items-center gap-6">
+      <a href="#about"    class="text-textmuted hover:text-textprimary transition-colors text-sm">About</a>
+      <a href="#projects" class="text-textmuted hover:text-textprimary transition-colors text-sm">Projects</a>
+      <a href="#skills"   class="text-textmuted hover:text-textprimary transition-colors text-sm">Skills</a>
+      <a href="#contact"  class="text-textmuted hover:text-textprimary transition-colors text-sm">Contact</a>
+      <a
+        href="/resume.pdf"
+        download
+        class="px-4 py-1.5 text-sm border border-coral text-coral rounded-md hover:bg-coral hover:text-bg transition-all"
+      >
+        Resume ↓
+      </a>
+    </div>
+  </div>
+</nav>
