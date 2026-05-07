@@ -4,5 +4,5 @@ import mdx from '@astrojs/mdx';
 
 export default defineConfig({
   integrations: [tailwind(), mdx()],
-  site: 'https://harshgajjar.dev',
+  site: 'https://harshgajjar7110.github.io',
 });
