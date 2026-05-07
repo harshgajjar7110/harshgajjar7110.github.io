@@ -20,5 +20,18 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
 # jetbrains setting folder
 .idea/
+
+# Superpowers brainstorm artifacts
+.superpowers/
+
+# Source PDF (committed as public/resume.pdf)
+Profile*.pdf
